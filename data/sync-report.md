@@ -4,59 +4,59 @@ Source: Crossref. This report records the latest completed run for each journal.
 
 | Journal | Status | Publication range | Indexed through (UTC) | Fetched | Added | Updated | Unchanged |
 |---|---|---|---|---:|---:|---:|---:|
-| Academy of Management Journal | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 448 | 1 | 413 | 34 |
-| Academy of Management Review | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 287 | 0 | 265 | 22 |
-| Administrative Science Quarterly | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 132 | 0 | 122 | 10 |
-| INFORMS Journal on Computing | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 111 | 2 | 101 | 8 |
-| Information Systems Research | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 197 | 0 | 181 | 16 |
-| Journal of Accounting Research | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 178 | 3 | 167 | 8 |
-| Journal of Accounting and Economics | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 212 | 3 | 201 | 8 |
-| Journal of Consumer Research | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 325 | 0 | 280 | 45 |
-| Journal of Financial Economics | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 642 | 11 | 573 | 58 |
-| Journal of International Business Studies | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 269 | 1 | 245 | 23 |
-| Journal of Marketing | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 287 | 4 | 263 | 20 |
-| Journal of Marketing Research | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 227 | 1 | 207 | 19 |
-| Journal of Operations Management | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 206 | 1 | 190 | 15 |
-| MIS Quarterly | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 306 | 2 | 274 | 30 |
-| Management Science | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 848 | 13 | 784 | 51 |
-| Manufacturing & Service Operations Management | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 194 | 2 | 186 | 6 |
-| Marketing Science | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 163 | 0 | 141 | 22 |
-| Operations Research | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 241 | 2 | 225 | 14 |
-| Organization Science | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 371 | 1 | 341 | 29 |
-| Production and Operations Management | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 366 | 6 | 339 | 21 |
-| Strategic Management Journal | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 489 | 2 | 452 | 35 |
-| The Accounting Review | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 319 | 1 | 300 | 18 |
-| The Journal of Finance | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 439 | 6 | 404 | 29 |
-| The Review of Financial Studies | success | 2006-01-01 – 2026-12-07 | 2026-12-07T11:46:39Z | 468 | 2 | 437 | 29 |
+| Academy of Management Journal | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 431 | 1 | 393 | 37 |
+| Academy of Management Review | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 283 | 1 | 257 | 25 |
+| Administrative Science Quarterly | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 108 | 0 | 100 | 8 |
+| INFORMS Journal on Computing | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 77 | 1 | 66 | 10 |
+| Information Systems Research | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 209 | 1 | 180 | 28 |
+| Journal of Accounting Research | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 169 | 1 | 160 | 8 |
+| Journal of Accounting and Economics | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 230 | 1 | 199 | 30 |
+| Journal of Consumer Research | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 313 | 2 | 280 | 31 |
+| Journal of Financial Economics | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 619 | 0 | 588 | 31 |
+| Journal of International Business Studies | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 326 | 1 | 313 | 12 |
+| Journal of Marketing | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 277 | 2 | 251 | 24 |
+| Journal of Marketing Research | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 1483 | 1 | 1482 | 0 |
+| Journal of Operations Management | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 180 | 0 | 165 | 15 |
+| MIS Quarterly | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 257 | 0 | 234 | 23 |
+| Management Science | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 1118 | 12 | 1055 | 51 |
+| Manufacturing & Service Operations Management | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 216 | 11 | 180 | 25 |
+| Marketing Science | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 172 | 1 | 159 | 12 |
+| Operations Research | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 225 | 11 | 190 | 24 |
+| Organization Science | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 303 | 4 | 260 | 39 |
+| Production and Operations Management | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 365 | 5 | 330 | 30 |
+| Strategic Management Journal | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 530 | 3 | 483 | 44 |
+| The Accounting Review | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 281 | 3 | 258 | 20 |
+| The Journal of Finance | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 432 | 4 | 416 | 12 |
+| The Review of Financial Studies | success | 2006-01-01 – 2026-12-14 | 2026-12-14T17:42:39Z | 479 | 5 | 452 | 22 |
 
 ## Catalog quality
 
 | Journal | Articles | No assigned issue | No authors | No redistributable abstract |
 |---|---:|---:|---:|---:|
-| Academy of Management Journal | 1654 | 52 (3.1%) | 50 (3.0%) | 1654 (100.0%) |
-| Academy of Management Review | 1283 | 65 (5.1%) | 54 (4.2%) | 1283 (100.0%) |
+| Academy of Management Journal | 1655 | 53 (3.2%) | 50 (3.0%) | 1655 (100.0%) |
+| Academy of Management Review | 1284 | 66 (5.1%) | 54 (4.2%) | 1284 (100.0%) |
 | Administrative Science Quarterly | 1125 | 12 (1.1%) | 171 (15.2%) | 1125 (100.0%) |
-| INFORMS Journal on Computing | 2015 | 552 (27.4%) | 76 (3.8%) | 2015 (100.0%) |
-| Information Systems Research | 1617 | 120 (7.4%) | 187 (11.6%) | 1617 (100.0%) |
-| Journal of Accounting Research | 981 | 30 (3.1%) | 156 (15.9%) | 981 (100.0%) |
-| Journal of Accounting and Economics | 1115 | 4 (0.4%) | 184 (16.5%) | 1115 (100.0%) |
-| Journal of Consumer Research | 1794 | 78 (4.3%) | 329 (18.3%) | 1794 (100.0%) |
+| INFORMS Journal on Computing | 2016 | 553 (27.4%) | 76 (3.8%) | 2016 (100.0%) |
+| Information Systems Research | 1618 | 121 (7.5%) | 187 (11.6%) | 1618 (100.0%) |
+| Journal of Accounting Research | 982 | 31 (3.2%) | 156 (15.9%) | 982 (100.0%) |
+| Journal of Accounting and Economics | 1116 | 5 (0.4%) | 184 (16.5%) | 1116 (100.0%) |
+| Journal of Consumer Research | 1796 | 80 (4.5%) | 329 (18.3%) | 1796 (100.0%) |
 | Journal of Financial Economics | 2918 | 428 (14.7%) | 261 (8.9%) | 2918 (100.0%) |
-| Journal of International Business Studies | 1674 | 42 (2.5%) | 64 (3.8%) | 1674 (100.0%) |
-| Journal of Marketing | 1240 | 91 (7.3%) | 65 (5.2%) | 1240 (100.0%) |
-| Journal of Marketing Research | 1482 | 57 (3.8%) | 65 (4.4%) | 1482 (100.0%) |
+| Journal of International Business Studies | 1675 | 43 (2.6%) | 64 (3.8%) | 1675 (100.0%) |
+| Journal of Marketing | 1242 | 84 (6.8%) | 65 (5.2%) | 1242 (100.0%) |
+| Journal of Marketing Research | 1483 | 58 (3.9%) | 65 (4.4%) | 1483 (100.0%) |
 | Journal of Operations Management | 1107 | 4 (0.4%) | 194 (17.5%) | 1107 (100.0%) |
 | MIS Quarterly | 1354 | 33 (2.4%) | 62 (4.6%) | 1354 (100.0%) |
-| Management Science | 6132 | 389 (6.3%) | 238 (3.9%) | 6132 (100.0%) |
-| Manufacturing & Service Operations Management | 1657 | 127 (7.7%) | 127 (7.7%) | 1657 (100.0%) |
-| Marketing Science | 1584 | 48 (3.0%) | 225 (14.2%) | 1584 (100.0%) |
-| Operations Research | 2792 | 103 (3.7%) | 249 (8.9%) | 2792 (100.0%) |
-| Organization Science | 1889 | 35 (1.9%) | 117 (6.2%) | 1889 (100.0%) |
-| Production and Operations Management | 3334 | 159 (4.8%) | 287 (8.6%) | 3334 (100.0%) |
-| Strategic Management Journal | 2329 | 33 (1.4%) | 218 (9.4%) | 2329 (100.0%) |
-| The Accounting Review | 2224 | 52 (2.3%) | 367 (16.5%) | 2224 (100.0%) |
-| The Journal of Finance | 2186 | 16 (0.7%) | 582 (26.6%) | 2186 (100.0%) |
-| The Review of Financial Studies | 2626 | 111 (4.2%) | 387 (14.7%) | 2626 (100.0%) |
+| Management Science | 6144 | 401 (6.5%) | 238 (3.9%) | 6144 (100.0%) |
+| Manufacturing & Service Operations Management | 1668 | 138 (8.3%) | 127 (7.6%) | 1668 (100.0%) |
+| Marketing Science | 1585 | 39 (2.5%) | 226 (14.3%) | 1585 (100.0%) |
+| Operations Research | 2803 | 113 (4.0%) | 249 (8.9%) | 2803 (100.0%) |
+| Organization Science | 1893 | 39 (2.1%) | 118 (6.2%) | 1893 (100.0%) |
+| Production and Operations Management | 3339 | 144 (4.3%) | 287 (8.6%) | 3339 (100.0%) |
+| Strategic Management Journal | 2332 | 36 (1.5%) | 218 (9.3%) | 2332 (100.0%) |
+| The Accounting Review | 2227 | 55 (2.5%) | 367 (16.5%) | 2227 (100.0%) |
+| The Journal of Finance | 2190 | 20 (0.9%) | 582 (26.6%) | 2190 (100.0%) |
+| The Review of Financial Studies | 2631 | 116 (4.4%) | 387 (14.7%) | 2631 (100.0%) |
 
 Only journal-article records matching the ISSN registry are included. Crossref does not reliably distinguish research articles from editorials or corrections; supplied titles and type labels are preserved.
 
